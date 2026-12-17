@@ -7,7 +7,7 @@
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "lint": "eslint . --ext .js",
     "lint:fix": "pnpm lint --fix",
@@ -35,14 +35,14 @@
   "dependencies": {
     "debug": "^4.4.3",
     "etag": "^2.0.0",
-    "joi": "^18.0.2",
+    "joi": "^18.3.2",
     "mongodb": "~7.10.1",
     "object-path": "^0.11.8",
     "omnibelt": "^5.0.0"
   },
   "devDependencies": {
     "@losant/eslint-config-losant": "^3.0.0",
-    "chai": "^6.2.2",
+    "chai": "^6.3.0",
     "chai-as-promised": "^8.0.2",
     "chai-datetime": "^1.8.1",
     "documentation": "^14.0.3",
