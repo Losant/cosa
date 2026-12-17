@@ -59,35 +59,36 @@
 *   [errors][55]
     *   [Conflict][56]
     *   [Validation][57]
-*   [ImmutableDefinedObject][58]
-    *   [Parameters][59]
-*   [ImmutableArray][60]
-    *   [Parameters][61]
-*   [ImmutableDate][62]
-    *   [Parameters][63]
-*   [ImmutableBSONObjectId][64]
-    *   [Parameters][65]
-*   [ImmutableObject][66]
-    *   [Parameters][67]
-*   [Immutable][68]
-*   [use][69]
-    *   [Parameters][70]
-*   [isImmutable][71]
-    *   [Parameters][72]
-*   [isImmutableType][73]
-    *   [Parameters][74]
-*   [create][75]
-    *   [Parameters][76]
+        *   [Parameters][58]
+*   [ImmutableDefinedObject][59]
+    *   [Parameters][60]
+*   [ImmutableArray][61]
+    *   [Parameters][62]
+*   [ImmutableDate][63]
+    *   [Parameters][64]
+*   [ImmutableBSONObjectId][65]
+    *   [Parameters][66]
+*   [ImmutableObject][67]
+    *   [Parameters][68]
+*   [Immutable][69]
+*   [use][70]
+    *   [Parameters][71]
+*   [isImmutable][72]
+    *   [Parameters][73]
+*   [isImmutableType][74]
+    *   [Parameters][75]
+*   [create][76]
+    *   [Parameters][77]
 
 ## cosa
 
-[lib/index.js:10-10][77]
+[lib/index.js:10-10][78]
 
 Main module that provides access to library classes and functions.
 
 ## db
 
-[lib/index.js:16-16][78]
+[lib/index.js:16-16][79]
 
 *   **See**: [Database][5]
 
@@ -95,29 +96,29 @@ Database connection instance.
 
 ## init
 
-[lib/index.js:26-29][79]
+[lib/index.js:26-29][80]
 
 Initialize cosa and connect to the database. Explicitly calling the
 function is not needed if `process.env.COSA_DB_URI` is properly set.
 
 ### Parameters
 
-*   `uri` **[string][80]?** URI to the database. If no URI is provided, the value
+*   `uri` **[string][81]?** URI to the database. If no URI is provided, the value
     of `process.env.COSA_DB_URI` is used. See
-    [https://docs.mongodb.com/manual/reference/connection-string/][81] for
+    [https://docs.mongodb.com/manual/reference/connection-string/][82] for
     information on the URI format.
 
-Returns **[Promise][82]** db.init promise
+Returns **[Promise][83]** db.init promise
 
 ## Database
 
-[lib/db.js:75-403][83]
+[lib/db.js:75-403][84]
 
 Singleton that provides methods for connecting to a MongoDB collection.
 
 ### init
 
-[lib/db.js:99-137][84]
+[lib/db.js:99-137][85]
 
 *   **See**: [init][3]
 
@@ -125,572 +126,576 @@ Initialize the database connection.
 
 #### Parameters
 
-*   `uri` **[string][80]?** URI to the database. If no URI is provided, the value
+*   `uri` **[string][81]?** URI to the database. If no URI is provided, the value
     of `process.env.COSA_DB_URI` is used. See
-    [https://docs.mongodb.com/manual/reference/connection-string/][81] for
+    [https://docs.mongodb.com/manual/reference/connection-string/][82] for
     information on the URI format.
-*   `options` **[object][85]?** Optional collection settings.
+*   `options` **[object][86]?** Optional collection settings.
 
-Returns **[Promise][82]** returns the db when connected
+Returns **[Promise][83]** returns the db when connected
 
 ### collection
 
-[lib/db.js:146-167][86]
+[lib/db.js:146-167][87]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Db.html#collection][87]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Db.html#collection][88]
 
 Fetch a specific database collection.
 
 #### Parameters
 
-*   `name` **[string][80]** Collection name.
-*   `options` **[object][85]?** Optional collection settings.
+*   `name` **[string][81]** Collection name.
+*   `options` **[object][86]?** Optional collection settings.
 
-Returns **[Promise][82]** resolves with the connection
+Returns **[Promise][83]** resolves with the connection
 
 ### find
 
-[lib/db.js:196-247][88]
+[lib/db.js:196-247][89]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html][89]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#find][90]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#findOne][91]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#count][92]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#readPreference][93]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#batchSize][94]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#noCursorTimeout][95]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#maxTimeMS][96]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html][90]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#find][91]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#findOne][92]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#count][93]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#readPreference][94]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#batchSize][95]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#noCursorTimeout][96]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#maxTimeMS][97]
 
 Fetches documents from a collection with the given query.
 
 #### Parameters
 
-*   `collectionName` **[string][80]** Name of the collection.
-*   `query` **[object][85]** MongoDB query object.
-*   `options` **[object][85]?** MongoDB query options. (optional, default `{}`)
+*   `collectionName` **[string][81]** Name of the collection.
+*   `query` **[object][86]** MongoDB query object.
+*   `options` **[object][86]?** MongoDB query options. (optional, default `{}`)
 
-    *   `options.fields` **[object][85]?** (deprecated, will be mapped to projection) The fields to return in the query. Object of fields to include or exclude (not both), {'a':1
-    *   `options.projection` **[object][85]?** The projection to return in the query. Object of projection to include or exclude (not both), {'a':1
-    *   `options.sort` **([object][85] | [Array][97])?** Set to sort the documents coming back from the query. Array of indexes, \[\['a', 1]] etc.
-    *   `options.skip` **[number][98]** Set to skip N documents ahead in your query (useful for pagination). (optional, default `0`)
-    *   `options.limit` **[object][85]** Sets the limit of documents returned in the query. (optional, default `1000`)
-    *   `options.count` **[object][85]** get a count of the items, instead of the items themselves. (optional, default `false`)
-    *   `options.findOne` **[object][85]** Should a single item be returned. (optional, default `false`)
-    *   `options.readPreference` **[object][85]?** the read preference for the query with one of the read constants
-    *   `options.batchSize` **[number][98]?** number of items per batch (default in mongo driver is 1000)
-    *   `options.noCursorTimeout` **[boolean][99]?** boolan, if the cursor can time out after being idle, mongo driver default is false
-    *   `options.maxTimeMS` **[number][98]?** maximum amount of time (in ms) this cursor is allowed to live
-    *   `options.session` **[object][85]?** Mongo session or Cosa Mongo session wrapper
+    *   `options.fields` **[object][86]?** (deprecated, will be mapped to projection) The fields to return in the query. Object of fields to include or exclude (not both), {'a':1
+    *   `options.projection` **[object][86]?** The projection to return in the query. Object of projection to include or exclude (not both), {'a':1
+    *   `options.sort` **([object][86] | [Array][98])?** Set to sort the documents coming back from the query. Array of indexes, \[\['a', 1]] etc.
+    *   `options.skip` **[number][99]** Set to skip N documents ahead in your query (useful for pagination). (optional, default `0`)
+    *   `options.limit` **[object][86]** Sets the limit of documents returned in the query. (optional, default `1000`)
+    *   `options.count` **[object][86]** get a count of the items, instead of the items themselves. (optional, default `false`)
+    *   `options.findOne` **[object][86]** Should a single item be returned. (optional, default `false`)
+    *   `options.readPreference` **[object][86]?** the read preference for the query with one of the read constants
+    *   `options.batchSize` **[number][99]?** number of items per batch (default in mongo driver is 1000)
+    *   `options.noCursorTimeout` **[boolean][100]?** boolan, if the cursor can time out after being idle, mongo driver default is false
+    *   `options.maxTimeMS` **[number][99]?** maximum amount of time (in ms) this cursor is allowed to live
+    *   `options.session` **[object][86]?** Mongo session or Cosa Mongo session wrapper
 
 Returns **[Cursor][27]** returns Cursor object
 
 ### insert
 
-[lib/db.js:261-278][100]
+[lib/db.js:261-278][101]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#insertMany][101]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#insertOne][102]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/BulkWriteOptions.html#writeConcern][103]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#insertMany][102]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#insertOne][103]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/BulkWriteOptions.html#writeConcern][104]
 
 Inserts the given docs into a collection.
 
 #### Parameters
 
-*   `collectionName` **[string][80]** Name of the collection.
-*   `docs` **([object][85] | [Array][97])** Documents objects to insert.
-*   `options` **[object][85]** options on insert (optional, default `{}`)
+*   `collectionName` **[string][81]** Name of the collection.
+*   `docs` **([object][86] | [Array][98])** Documents objects to insert.
+*   `options` **[object][86]** options on insert (optional, default `{}`)
 
-    *   `options.writeConcern` **[object][85]?** the write concern
-    *   `options.session` **[object][85]?** Mongo session or Cosa Mongo session wrapper
+    *   `options.writeConcern` **[object][86]?** the write concern
+    *   `options.session` **[object][86]?** Mongo session or Cosa Mongo session wrapper
 
-Returns **[Promise][82]** resolves with an object with results, and ops as keys
+Returns **[Promise][83]** resolves with an object with results, and ops as keys
 
 ### update
 
-[lib/db.js:295-304][104]
+[lib/db.js:295-304][105]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#updateMany][105]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#updateOne][106]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/BulkWriteOptions.html#writeConcern][103]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#updateMany][106]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#updateOne][107]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/BulkWriteOptions.html#writeConcern][104]
 
 Updates docs in a collection.
 
 #### Parameters
 
-*   `collectionName` **[string][80]** Name of the collection.
-*   `query` **[object][85]** Query to find which documents to update.
-*   `update` **[object][85]** Document properties to update.
-*   `options` **[object][85]?** Optional settings see mongo documentation (optional, default `{}`)
+*   `collectionName` **[string][81]** Name of the collection.
+*   `query` **[object][86]** Query to find which documents to update.
+*   `update` **[object][86]** Document properties to update.
+*   `options` **[object][86]?** Optional settings see mongo documentation (optional, default `{}`)
 
-    *   `options.multiple` **[boolean][99]** Should multiple documents be updated. (optional, default `false`)
-    *   `options.upsert` **[boolean][99]** Should documents be inserted if they don't already exist. (optional, default `false`)
-    *   `options.writeConcern` **[object][85]?** the write concern options
-    *   `options.session` **[object][85]?** Mongo session or Cosa Mongo session wrapper
+    *   `options.multiple` **[boolean][100]** Should multiple documents be updated. (optional, default `false`)
+    *   `options.upsert` **[boolean][100]** Should documents be inserted if they don't already exist. (optional, default `false`)
+    *   `options.writeConcern` **[object][86]?** the write concern options
+    *   `options.session` **[object][86]?** Mongo session or Cosa Mongo session wrapper
 
-Returns **[Promise][82]** resolves with an object with results, and ops as keys
+Returns **[Promise][83]** resolves with an object with results, and ops as keys
 
 ### remove
 
-[lib/db.js:319-326][107]
+[lib/db.js:319-326][108]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#deleteMany][108]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#deleteOne][109]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/DeleteOptions.html#writeConcern][110]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#deleteMany][109]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#deleteOne][110]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/DeleteOptions.html#writeConcern][111]
 
 Removes docs from a collection.
 
 #### Parameters
 
-*   `collectionName` **[string][80]** Name of the collection.
-*   `query` **[object][85]** Query to find which documents to remove.
-*   `options` **[object][85]?** Optional settings see mongo documentation (optional, default `{}`)
+*   `collectionName` **[string][81]** Name of the collection.
+*   `query` **[object][86]** Query to find which documents to remove.
+*   `options` **[object][86]?** Optional settings see mongo documentation (optional, default `{}`)
 
-    *   `options.multiple` **[boolean][99]** Should multiple documents be removed. (optional, default `false`)
-    *   `options.writeConcern` **[object][85]?** the write concern options
-    *   `options.session` **[object][85]?** Mongo session or Cosa Mongo session wrapper
+    *   `options.multiple` **[boolean][100]** Should multiple documents be removed. (optional, default `false`)
+    *   `options.writeConcern` **[object][86]?** the write concern options
+    *   `options.session` **[object][86]?** Mongo session or Cosa Mongo session wrapper
 
-Returns **[Promise][82]** resolves with an object with results, and ops as keys
+Returns **[Promise][83]** resolves with an object with results, and ops as keys
 
 ### aggregate
 
-[lib/db.js:343-352][111]
+[lib/db.js:343-352][112]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#aggregate][112]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#readPreference][113]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#batchSize][114]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#maxTimeMS][115]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#aggregate][113]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#readPreference][114]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#batchSize][115]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#maxTimeMS][116]
 
 Executes aggregation pipeline against a collection.
 
 #### Parameters
 
-*   `collectionName` **[string][80]** Name of the collection.
-*   `pipeline` **[object][85]** Aggregation pipeline.
-*   `options` **[object][85]?** Optional settings see mongo documentation (optional, default `{}`)
+*   `collectionName` **[string][81]** Name of the collection.
+*   `pipeline` **[object][86]** Aggregation pipeline.
+*   `options` **[object][86]?** Optional settings see mongo documentation (optional, default `{}`)
 
-    *   `options.readPreference` **[object][85]?** the read preference for the query with one of the read constants
-    *   `options.batchSize` **[number][98]?** number of items per batch (default in mongo driver is 1000)
-    *   `options.maxTimeMS` **[number][98]?** maximum amount of time (in ms) this cursor is allowed to live
-    *   `options.session` **[object][85]?** Mongo session or Cosa Mongo session wrapper
+    *   `options.readPreference` **[object][86]?** the read preference for the query with one of the read constants
+    *   `options.batchSize` **[number][99]?** number of items per batch (default in mongo driver is 1000)
+    *   `options.maxTimeMS` **[number][99]?** maximum amount of time (in ms) this cursor is allowed to live
+    *   `options.session` **[object][86]?** Mongo session or Cosa Mongo session wrapper
 
-Returns **[Promise][82]** resolves with the result of the aggregation from mongo
+Returns **[Promise][83]** resolves with the result of the aggregation from mongo
 
 ### distinct
 
-[lib/db.js:368-376][116]
+[lib/db.js:368-376][117]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#distinct][117]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/CommandOperationOptions.html#readPreference][118]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/CommandOperationOptions.html#maxTimeMS][119]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#distinct][118]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/CommandOperationOptions.html#readPreference][119]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/CommandOperationOptions.html#maxTimeMS][120]
 
 Returns list of unique values for the given key across a collection.
 
 #### Parameters
 
-*   `collectionName` **[string][80]** Name of the collection.
-*   `key` **[string][80]** Document property.
-*   `query` **[object][85]** Query to find which documents evaluate.
-*   `options` **[object][85]?** Optional settings see mongo documentation (optional, default `{}`)
+*   `collectionName` **[string][81]** Name of the collection.
+*   `key` **[string][81]** Document property.
+*   `query` **[object][86]** Query to find which documents evaluate.
+*   `options` **[object][86]?** Optional settings see mongo documentation (optional, default `{}`)
 
-    *   `options.readPreference` **[string][80]?** the read preference for the query
-    *   `options.maxTimeMS` **[number][98]?** maximum amount of time (in ms) this cursor is allowed to live
-    *   `options.session` **[object][85]?** Mongo session or Cosa Mongo session wrapper
+    *   `options.readPreference` **[string][81]?** the read preference for the query
+    *   `options.maxTimeMS` **[number][99]?** maximum amount of time (in ms) this cursor is allowed to live
+    *   `options.session` **[object][86]?** Mongo session or Cosa Mongo session wrapper
 
-Returns **[Promise][82]** resolves with the result of the distinct query from mongo
+Returns **[Promise][83]** resolves with the result of the distinct query from mongo
 
 ### replace
 
-[lib/db.js:390-401][120]
+[lib/db.js:390-401][121]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#replaceOne][121]
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/ReplaceOptions.html#writeConcern][122]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#replaceOne][122]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/interfaces/ReplaceOptions.html#writeConcern][123]
 
 Replace a doc in a collection.
 
 #### Parameters
 
-*   `collectionName` **[string][80]** Name of the collection.
-*   `query` **[object][85]** Query to find which documents evaluate.
-*   `replace` **[object][85]** doc to save on the collection
-*   `options` **[object][85]?** Optional settings see mongo documentation (optional, default `{}`)
+*   `collectionName` **[string][81]** Name of the collection.
+*   `query` **[object][86]** Query to find which documents evaluate.
+*   `replace` **[object][86]** doc to save on the collection
+*   `options` **[object][86]?** Optional settings see mongo documentation (optional, default `{}`)
 
-    *   `options.writeConcern` **[object][85]?** the write concern options
-    *   `options.session` **[object][85]?** Mongo session or Cosa Mongo session wrapper
+    *   `options.writeConcern` **[object][86]?** the write concern options
+    *   `options.session` **[object][86]?** Mongo session or Cosa Mongo session wrapper
 
-Returns **[Promise][82]** resolves with the result of the distinct query from mongo
+Returns **[Promise][83]** resolves with the result of the distinct query from mongo
 
 ## Model
 
-[lib/model.js:392-543][123]
+[lib/model.js:391-542][124]
 
 Static class for working with Models
 
 ### define
 
-[lib/model.js:392-543][123]
+[lib/model.js:391-542][124]
 
 #### Parameters
 
-*   `definition` **[Object][85]** the model in object form, properties, methods, virtuals
+*   `definition` **[Object][86]** the model in object form, properties, methods, virtuals
 
-Returns **[Object][85]** an instance of Model
+Returns **[Object][86]** an instance of Model
 
 ## Cursor
 
-[lib/cursor.js:8-199][124]
+[lib/cursor.js:8-199][125]
 
 Wrapper around MongoDB Cursor to convert results to Models.
 
 ### Parameters
 
-*   `cursor` **[object][85]** MongoDB cursor object
-*   `factory` **[function][125]** Factory function used to create Models based on document from cursor.
+*   `cursor` **[object][86]** MongoDB cursor object
+*   `factory` **[function][126]** Factory function used to create Models based on document from cursor.
 
 ### forEach
 
-[lib/cursor.js:20-24][126]
+[lib/cursor.js:20-24][127]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#forEach][127]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#forEach][128]
 
 Iterates over cursor and executes the iterator for each model returned.
 
 #### Parameters
 
-*   `iterator` **[function][125]** a function that will be called for each doc
+*   `iterator` **[function][126]** a function that will be called for each doc
 
-Returns **[Promise][82]** resolves when list is exhausted.
+Returns **[Promise][83]** resolves when list is exhausted.
 
 ### forEachParallelLimitP
 
-[lib/cursor.js:32-55][128]
+[lib/cursor.js:32-55][129]
 
 Executes the iterator for the max number of items in parallel.
 
 #### Parameters
 
-*   `maxParallel` **[number][98]** the max number of items to run in parallel
-*   `iterator` **[function][125]** a function that will be called for each doc
+*   `maxParallel` **[number][99]** the max number of items to run in parallel
+*   `iterator` **[function][126]** a function that will be called for each doc
 
-Returns **[Promise][82]** resolves when list is exhausted.
+Returns **[Promise][83]** resolves when list is exhausted.
 
 ### count
 
-[lib/cursor.js:64-66][129]
+[lib/cursor.js:64-66][130]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#count][130]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#count][131]
 
 Returns the count of documents on the cursor.
 
 #### Parameters
 
-*   `applySkipLimit` **[boolean][99]** the number of docs to skip over in the count
-*   `options` **[object][85]** mongo cursor count options
+*   `applySkipLimit` **[boolean][100]** the number of docs to skip over in the count
+*   `options` **[object][86]** mongo cursor count options
 
-Returns **[number][98]** the count of items in the list
+Returns **[number][99]** the count of items in the list
 
 ### close
 
-[lib/cursor.js:73-75][131]
+[lib/cursor.js:73-75][132]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#close-1][132]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#close-1][133]
 
 Close the underlying MongoDB cursor.
 
-Returns **[boolean][99]** `true` if cursor is successfully closed
+Returns **[boolean][100]** `true` if cursor is successfully closed
 
 ### isClosed
 
-[lib/cursor.js:82-84][133]
+[lib/cursor.js:82-84][134]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#closed][134]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#closed][135]
 
 Returns `true` if the cursor is closed.
 
-Returns **[boolean][99]** `true` if the cursor is closed.
+Returns **[boolean][100]** `true` if the cursor is closed.
 
 ### filter
 
-[lib/cursor.js:92-95][135]
+[lib/cursor.js:92-95][136]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#filter][136]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#filter][137]
 
 Sets the cursor query filter.
 
 #### Parameters
 
-*   `filter` **[object][85]** The filter object used for the cursor.
+*   `filter` **[object][86]** The filter object used for the cursor.
 
 Returns **[Cursor][27]** the cursor instance
 
 ### limit
 
-[lib/cursor.js:103-106][137]
+[lib/cursor.js:103-106][138]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#limit][138]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#limit][139]
 
 Sets the cursor limit.
 
 #### Parameters
 
-*   `limit` **[number][98]** A number to limit the cursor by.
+*   `limit` **[number][99]** A number to limit the cursor by.
 
 Returns **[Cursor][27]** the cursor instance
 
 ### map
 
-[lib/cursor.js:114-118][139]
+[lib/cursor.js:114-118][140]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#map][140]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#map][141]
 
 Maps cursor results using the provided function.
 
 #### Parameters
 
-*   `transform` **[function][125]** A function that will be called by each document in the cursor.
+*   `transform` **[function][126]** A function that will be called by each document in the cursor.
 
 Returns **[Cursor][27]** the cursor instance
 
 ### max
 
-[lib/cursor.js:126-129][141]
+[lib/cursor.js:126-129][142]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#max][142]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#max][143]
 
 Sets the cursor max.
 
 #### Parameters
 
-*   `max` **[number][98]** Specify a $max value to specify the exclusive upper bound for a specific index in order to constrain the results of find().
+*   `max` **[number][99]** Specify a $max value to specify the exclusive upper bound for a specific index in order to constrain the results of find().
 
 Returns **[Cursor][27]** the cursor instance
 
 ### min
 
-[lib/cursor.js:137-140][143]
+[lib/cursor.js:137-140][144]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#min][144]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#min][145]
 
 Sets the cursor min.
 
 #### Parameters
 
-*   `min` **[number][98]** Specify a $min value to specify the inclusive lower bound for a specific index in order to constrain the results of find().
+*   `min` **[number][99]** Specify a $min value to specify the inclusive lower bound for a specific index in order to constrain the results of find().
 
 Returns **[Cursor][27]** the cursor instance
 
 ### next
 
-[lib/cursor.js:147-150][145]
+[lib/cursor.js:147-150][146]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#next][146]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#next][147]
 
 Get the next available document from the cursor.
 
-Returns **[Promise][82]** resolves with the next document from the cursor.
+Returns **[Promise][83]** resolves with the next document from the cursor.
 
 ### serialForEach
 
-[lib/cursor.js:158-166][147]
+[lib/cursor.js:158-166][148]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#forEach][127]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#forEach][128]
 
 Like `Cursor.forEach` but guarantees non-parallel execution of iterator.
 
 #### Parameters
 
-*   `iterator` **[function][125]** the function that will be called by each document serially.
+*   `iterator` **[function][126]** the function that will be called by each document serially.
 
-Returns **[Promise][82]** resolves when each item in the cursor has been passed to the iterator function
+Returns **[Promise][83]** resolves when each item in the cursor has been passed to the iterator function
 
 ### skip
 
-[lib/cursor.js:174-177][148]
+[lib/cursor.js:174-177][149]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#skip][149]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#skip][150]
 
 Sets the cursor skip.
 
 #### Parameters
 
-*   `value` **[number][98]** The skip for the cursor query.
+*   `value` **[number][99]** The skip for the cursor query.
 
 Returns **[Cursor][27]** the cursor instance
 
 ### sort
 
-[lib/cursor.js:186-189][150]
+[lib/cursor.js:186-189][151]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#sort][151]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#sort][152]
 
 Sets the cursor sort.
 
 #### Parameters
 
-*   `sortOrList` **([string][80] | [Array][97])** The key or keys set for the sort.
-*   `direction` **[number][98]** `1` or `-1` for ascending or descending
+*   `sortOrList` **([string][81] | [Array][98])** The key or keys set for the sort.
+*   `direction` **[number][99]** `1` or `-1` for ascending or descending
 
 Returns **[Cursor][27]** the cursor instance
 
 ### toArray
 
-[lib/cursor.js:196-198][152]
+[lib/cursor.js:196-198][153]
 
-*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#toArray][153]
+*   **See**: [https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#toArray][154]
 
 Returns the cursor results as an array.
 
-Returns **[Promise][82]** that resolves into an array from the cursor
+Returns **[Promise][83]** that resolves into an array from the cursor
 
 ## errors
 
-[lib/errors.js:19-39][154]
+[lib/errors.js:7-34][155]
 
 Custom errors.
 
 ### Conflict
 
-[lib/errors.js:24-28][155]
+[lib/errors.js:12-16][156]
 
 Error used when an action results in a conflict between documents.
 
 ### Validation
 
-[lib/errors.js:33-37][156]
+[lib/errors.js:21-33][157]
 
 Error used when validation of a document fails.
 
+#### Parameters
+
+*   `cause` &#x20;
+
 ## ImmutableDefinedObject
 
-[lib/defined-object.js:16-58][157]
+[lib/defined-object.js:16-58][158]
 
 Immutable handler used to create an immutable object based on definition
 describing the object properties and methods.
 
 ### Parameters
 
-*   `data` **[object][85]** Underlying defined object
-*   `builder` **[object][85]** Builder instance
-*   `options` **[object][85]** Optional settings
+*   `data` **[object][86]** Underlying defined object
+*   `builder` **[object][86]** Builder instance
+*   `options` **[object][86]** Optional settings
 
-    *   `options.definition` **[object][85]** Defintion settings
+    *   `options.definition` **[object][86]** Defintion settings
 
-        *   `options.definition.properties` **[object][85]?** Describes the properties of the immutable object.
-        *   `options.definition.virtuals` **[object][85]?** Describes the virtual properties of the immutable object.
-        *   `options.definition.methods` **[object][85]?** Describes the methods of the immutable object.
+        *   `options.definition.properties` **[object][86]?** Describes the properties of the immutable object.
+        *   `options.definition.virtuals` **[object][86]?** Describes the virtual properties of the immutable object.
+        *   `options.definition.methods` **[object][86]?** Describes the methods of the immutable object.
 
-Returns **[undefined][158]** no return value
+Returns **[undefined][159]** no return value
 
 ## ImmutableArray
 
-[lib/array.js:12-76][159]
+[lib/array.js:12-76][160]
 
 Immutable handler used to wrap a javascript array.
 
 ### Parameters
 
-*   `data` **[object][85]** Underlying array
-*   `builder` **[object][85]** Builder instance
-*   `options` **[object][85]** Optional settings
+*   `data` **[object][86]** Underlying array
+*   `builder` **[object][86]** Builder instance
+*   `options` **[object][86]** Optional settings
 
-Returns **[undefined][158]** no return value
+Returns **[undefined][159]** no return value
 
 ## ImmutableDate
 
-[lib/date.js:11-43][160]
+[lib/date.js:11-43][161]
 
 Immutable handler used to wrap javascript Dates.
 
 ### Parameters
 
-*   `data` **[object][85]** Underlying date
-*   `builder` **[object][85]** Builder instance
-*   `options` **[object][85]** Optional settings
+*   `data` **[object][86]** Underlying date
+*   `builder` **[object][86]** Builder instance
+*   `options` **[object][86]** Optional settings
 
-Returns **[undefined][158]** no return value
+Returns **[undefined][159]** no return value
 
 ## ImmutableBSONObjectId
 
-[lib/bson-objectId.js:9-35][161]
+[lib/bson-objectId.js:9-35][162]
 
 Immutable handler used to wrap bson ObjectId.
 
 ### Parameters
 
-*   `data` **[object][85]** the object id
-*   `builder` **[object][85]** the immutable handler to wrapper the object id.
+*   `data` **[object][86]** the object id
+*   `builder` **[object][86]** the immutable handler to wrapper the object id.
 
-Returns **[undefined][158]** this adds methods on to the builder.
+Returns **[undefined][159]** this adds methods on to the builder.
 
 ## ImmutableObject
 
-[lib/object.js:20-26][162]
+[lib/object.js:20-26][163]
 
 Immutable handler used to wrap a simple javascript object.
 
 ### Parameters
 
-*   `data` **[object][85]** Underlying array
-*   `builder` **[object][85]** Builder instance
+*   `data` **[object][86]** Underlying array
+*   `builder` **[object][86]** Builder instance
 
-Returns **[undefined][158]** no return value
+Returns **[undefined][159]** no return value
 
 ## Immutable
 
-[lib/immutable.js:35-126][163]
+[lib/immutable.js:35-126][164]
 
 Static class for working with immutable data types.
 
 ## use
 
-[lib/immutable.js:44-53][164]
+[lib/immutable.js:44-53][165]
 
 Registers an immutable handler for the given data type. Handlers are used
 to wrap specific data types. For example BSON ObjectIds or Dates.
 
 ### Parameters
 
-*   `type` **[string][80]** the name of the type (optional, default `*`)
-*   `handler` **[function][125]** the handler for the type
+*   `type` **[string][81]** the name of the type (optional, default `*`)
+*   `handler` **[function][126]** the handler for the type
 
-Returns **[undefined][158]** no return value
+Returns **[undefined][159]** no return value
 
 ## isImmutable
 
-[lib/immutable.js:60-63][165]
+[lib/immutable.js:60-63][166]
 
 Returns `true` if the given value is an Immutable.
 
 ### Parameters
 
-*   `value` **[object][85]** a value to check
+*   `value` **[object][86]** a value to check
 
-Returns **[boolean][99]** if it is an immutable instance
+Returns **[boolean][100]** if it is an immutable instance
 
 ## isImmutableType
 
-[lib/immutable.js:71-73][166]
+[lib/immutable.js:71-73][167]
 
 Returns `true` if the given value is an Immutable of the given type.
 
 ### Parameters
 
-*   `value` **[object][85]** a value to check
-*   `type` **[string][80]** type to check against
+*   `value` **[object][86]** a value to check
+*   `type` **[string][81]** type to check against
 
-Returns **[boolean][99]** if the value is an immutable instance of that type
+Returns **[boolean][100]** if the value is an immutable instance of that type
 
 ## create
 
-[lib/immutable.js:81-125][167]
+[lib/immutable.js:81-125][168]
 
 Creates an immutable object based on the given data.
 
 ### Parameters
 
-*   `data` **[object][85]** Object to make immutable.
-*   `options` **[object][85]?** Options passed to the immutable handler for the given data type. (optional, default `{}`)
+*   `data` **[object][86]** Object to make immutable.
+*   `options` **[object][86]?** Options passed to the immutable handler for the given data type. (optional, default `{}`)
 
-Returns **[object][85]** the immutable wrapped object
+Returns **[object][86]** the immutable wrapped object
 
 [1]: #cosa
 
@@ -806,222 +811,224 @@ Returns **[object][85]** the immutable wrapped object
 
 [57]: #validation
 
-[58]: #immutabledefinedobject
+[58]: #parameters-23
 
-[59]: #parameters-23
+[59]: #immutabledefinedobject
 
-[60]: #immutablearray
+[60]: #parameters-24
 
-[61]: #parameters-24
+[61]: #immutablearray
 
-[62]: #immutabledate
+[62]: #parameters-25
 
-[63]: #parameters-25
+[63]: #immutabledate
 
-[64]: #immutablebsonobjectid
+[64]: #parameters-26
 
-[65]: #parameters-26
+[65]: #immutablebsonobjectid
 
-[66]: #immutableobject
+[66]: #parameters-27
 
-[67]: #parameters-27
+[67]: #immutableobject
 
-[68]: #immutable
+[68]: #parameters-28
 
-[69]: #use
+[69]: #immutable
 
-[70]: #parameters-28
+[70]: #use
 
-[71]: #isimmutable
+[71]: #parameters-29
 
-[72]: #parameters-29
+[72]: #isimmutable
 
-[73]: #isimmutabletype
+[73]: #parameters-30
 
-[74]: #parameters-30
+[74]: #isimmutabletype
 
-[75]: #create
+[75]: #parameters-31
 
-[76]: #parameters-31
+[76]: #create
 
-[77]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/index.js#L10-L10 "Source code on GitHub"
+[77]: #parameters-32
 
-[78]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/index.js#L16-L16 "Source code on GitHub"
+[78]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/index.js#L10-L10 "Source code on GitHub"
 
-[79]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/index.js#L26-L29 "Source code on GitHub"
+[79]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/index.js#L16-L16 "Source code on GitHub"
 
-[80]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
+[80]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/index.js#L26-L29 "Source code on GitHub"
 
-[81]: https://docs.mongodb.com/manual/reference/connection-string/
+[81]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
 
-[82]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise
+[82]: https://docs.mongodb.com/manual/reference/connection-string/
 
-[83]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L75-L403 "Source code on GitHub"
+[83]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
-[84]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L99-L137 "Source code on GitHub"
+[84]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L75-L403 "Source code on GitHub"
 
-[85]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
+[85]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L99-L137 "Source code on GitHub"
 
-[86]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L146-L167 "Source code on GitHub"
+[86]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
 
-[87]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Db.html#collection
+[87]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L146-L167 "Source code on GitHub"
 
-[88]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L196-L247 "Source code on GitHub"
+[88]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Db.html#collection
 
-[89]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html
+[89]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L196-L247 "Source code on GitHub"
 
-[90]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#find
+[90]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html
 
-[91]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#findOne
+[91]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#find
 
-[92]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#count
+[92]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#findOne
 
-[93]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#readPreference
+[93]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#count
 
-[94]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#batchSize
+[94]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#readPreference
 
-[95]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#noCursorTimeout
+[95]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#batchSize
 
-[96]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#maxTimeMS
+[96]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#noCursorTimeout
 
-[97]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
+[97]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/FindOptions.html#maxTimeMS
 
-[98]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+[98]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
 
-[99]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[99]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
 
-[100]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L261-L278 "Source code on GitHub"
+[100]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
 
-[101]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#insertMany
+[101]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L261-L278 "Source code on GitHub"
 
-[102]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#insertOne
+[102]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#insertMany
 
-[103]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/BulkWriteOptions.html#writeConcern
+[103]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#insertOne
 
-[104]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L295-L304 "Source code on GitHub"
+[104]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/BulkWriteOptions.html#writeConcern
 
-[105]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#updateMany
+[105]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L295-L304 "Source code on GitHub"
 
-[106]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#updateOne
+[106]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#updateMany
 
-[107]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L319-L326 "Source code on GitHub"
+[107]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#updateOne
 
-[108]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#deleteMany
+[108]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L319-L326 "Source code on GitHub"
 
-[109]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#deleteOne
+[109]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#deleteMany
 
-[110]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/DeleteOptions.html#writeConcern
+[110]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#deleteOne
 
-[111]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L343-L352 "Source code on GitHub"
+[111]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/DeleteOptions.html#writeConcern
 
-[112]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#aggregate
+[112]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L343-L352 "Source code on GitHub"
 
-[113]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#readPreference
+[113]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#aggregate
 
-[114]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#batchSize
+[114]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#readPreference
 
-[115]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#maxTimeMS
+[115]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#batchSize
 
-[116]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L368-L376 "Source code on GitHub"
+[116]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/AggregateOptions.html#maxTimeMS
 
-[117]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#distinct
+[117]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L368-L376 "Source code on GitHub"
 
-[118]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/CommandOperationOptions.html#readPreference
+[118]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#distinct
 
-[119]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/CommandOperationOptions.html#maxTimeMS
+[119]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/CommandOperationOptions.html#readPreference
 
-[120]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/db.js#L390-L401 "Source code on GitHub"
+[120]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/CommandOperationOptions.html#maxTimeMS
 
-[121]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#replaceOne
+[121]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/db.js#L390-L401 "Source code on GitHub"
 
-[122]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/ReplaceOptions.html#writeConcern
+[122]: https://mongodb.github.io/node-mongodb-native/6.3/classes/Collection.html#replaceOne
 
-[123]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/model.js#L392-L543 "Source code on GitHub"
+[123]: https://mongodb.github.io/node-mongodb-native/6.3/interfaces/ReplaceOptions.html#writeConcern
 
-[124]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L8-L199 "Source code on GitHub"
+[124]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/model.js#L391-L542 "Source code on GitHub"
 
-[125]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
+[125]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L8-L199 "Source code on GitHub"
 
-[126]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L20-L24 "Source code on GitHub"
+[126]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
 
-[127]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#forEach
+[127]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L20-L24 "Source code on GitHub"
 
-[128]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L32-L55 "Source code on GitHub"
+[128]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#forEach
 
-[129]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L64-L66 "Source code on GitHub"
+[129]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L32-L55 "Source code on GitHub"
 
-[130]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#count
+[130]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L64-L66 "Source code on GitHub"
 
-[131]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L73-L75 "Source code on GitHub"
+[131]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#count
 
-[132]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#close-1
+[132]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L73-L75 "Source code on GitHub"
 
-[133]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L82-L84 "Source code on GitHub"
+[133]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#close-1
 
-[134]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#closed
+[134]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L82-L84 "Source code on GitHub"
 
-[135]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L92-L95 "Source code on GitHub"
+[135]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#closed
 
-[136]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#filter
+[136]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L92-L95 "Source code on GitHub"
 
-[137]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L103-L106 "Source code on GitHub"
+[137]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#filter
 
-[138]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#limit
+[138]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L103-L106 "Source code on GitHub"
 
-[139]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L114-L118 "Source code on GitHub"
+[139]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#limit
 
-[140]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#map
+[140]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L114-L118 "Source code on GitHub"
 
-[141]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L126-L129 "Source code on GitHub"
+[141]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#map
 
-[142]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#max
+[142]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L126-L129 "Source code on GitHub"
 
-[143]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L137-L140 "Source code on GitHub"
+[143]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#max
 
-[144]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#min
+[144]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L137-L140 "Source code on GitHub"
 
-[145]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L147-L150 "Source code on GitHub"
+[145]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#min
 
-[146]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#next
+[146]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L147-L150 "Source code on GitHub"
 
-[147]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L158-L166 "Source code on GitHub"
+[147]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#next
 
-[148]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L174-L177 "Source code on GitHub"
+[148]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L158-L166 "Source code on GitHub"
 
-[149]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#skip
+[149]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L174-L177 "Source code on GitHub"
 
-[150]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L186-L189 "Source code on GitHub"
+[150]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#skip
 
-[151]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#sort
+[151]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L186-L189 "Source code on GitHub"
 
-[152]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/cursor.js#L196-L198 "Source code on GitHub"
+[152]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#sort
 
-[153]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#toArray
+[153]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/cursor.js#L196-L198 "Source code on GitHub"
 
-[154]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/errors.js#L19-L39 "Source code on GitHub"
+[154]: https://mongodb.github.io/node-mongodb-native/6.3/classes/FindCursor.html#toArray
 
-[155]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/errors.js#L24-L28 "Source code on GitHub"
+[155]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/errors.js#L7-L34 "Source code on GitHub"
 
-[156]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/errors.js#L33-L37 "Source code on GitHub"
+[156]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/errors.js#L12-L16 "Source code on GitHub"
 
-[157]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/defined-object.js#L16-L58 "Source code on GitHub"
+[157]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/errors.js#L21-L33 "Source code on GitHub"
 
-[158]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined
+[158]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/defined-object.js#L16-L58 "Source code on GitHub"
 
-[159]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/array.js#L12-L76 "Source code on GitHub"
+[159]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined
 
-[160]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/date.js#L11-L43 "Source code on GitHub"
+[160]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/array.js#L12-L76 "Source code on GitHub"
 
-[161]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/bson-objectId.js#L9-L35 "Source code on GitHub"
+[161]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/date.js#L11-L43 "Source code on GitHub"
 
-[162]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/object.js#L20-L26 "Source code on GitHub"
+[162]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/bson-objectId.js#L9-L35 "Source code on GitHub"
 
-[163]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/immutable.js#L35-L126 "Source code on GitHub"
+[163]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/object.js#L20-L26 "Source code on GitHub"
 
-[164]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/immutable.js#L44-L53 "Source code on GitHub"
+[164]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/immutable.js#L35-L126 "Source code on GitHub"
 
-[165]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/immutable.js#L60-L63 "Source code on GitHub"
+[165]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/immutable.js#L44-L53 "Source code on GitHub"
 
-[166]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/immutable.js#L71-L73 "Source code on GitHub"
+[166]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/immutable.js#L60-L63 "Source code on GitHub"
 
-[167]: https://github.com/Losant/cosa/blob/79e238b194b935ab31308226575fd6efcafa0aeb/lib/immutable.js#L81-L125 "Source code on GitHub"
+[167]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/immutable.js#L71-L73 "Source code on GitHub"
+
+[168]: https://github.com/Losant/cosa/blob/75e030c3d83a40c3b2a028f4d3b52cf2f2b15ec9/lib/immutable.js#L81-L125 "Source code on GitHub"
